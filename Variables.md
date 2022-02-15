@@ -15,9 +15,9 @@ variables are so simple and that's why I love python below is an example:
 **listVar = ['PC','Laptop','Keyboard','Mouse']**
 
 **dictVar = {'Apple':'Red','year': 2022,}**
-**`**
+
 **You can also store input from a user in a variable like-so:**
-**`**
+
 **userInput = input("Enter your input:") # the "Enter your input:" is not needed unless you want to let the user know what they are entering just need #input()**
 **`**
 
